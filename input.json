@@ -1,0 +1,30 @@
+[
+  {
+    "name": "John Doe",
+    "email": "john@example.com",
+    "age": 30,
+    "id": "u1",
+    "extra_field": "should_be_ignored"
+  },
+  {
+    "name": "Alice Smith",
+    "email": "alice@example.com",
+    "age": 28,
+    "id": "u2",
+    "department": "Engineering"
+  },
+  {
+    "name": "Charlie Brown",
+    "email": "charlie@example.com",
+    "age": 35,
+    "id": "u3",
+    "phone": "555-1234"
+  },
+  {
+    "name": "Bob Johnson",
+    "email": "bob@example.com",
+    "age": 32,
+    "id": "u4",
+    "location": "New York"
+  }
+]

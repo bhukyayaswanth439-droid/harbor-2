@@ -1,0 +1,9 @@
+[task]
+name = "json_transform"
+description = "Transform and normalize JSON user data by sorting and extracting specific fields"
+difficulty = "easy"
+memory_mb = 256
+storage_mb = 1024
+
+[evaluation]
+type = "exact_match"
